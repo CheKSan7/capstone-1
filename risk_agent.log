@@ -1,0 +1,23 @@
+nohup: ignoring input
+INFO:     Will watch for changes in these directories: ['/workspaces/capstone-1']
+INFO:     Uvicorn running on http://127.0.0.1:8102 (Press CTRL+C to quit)
+INFO:     Started reloader process [33367] using WatchFiles
+INFO:     Started server process [33371]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app/agents/risk_agent.py', 'streamlit_app.py', 'app/api.py', 'app/agents/decision_agent.py', 'app/agents/applicant_agent.py', 'app/orchestrator.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [33371]
+INFO:     Started server process [36130]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app/agents/risk_agent.py', 'streamlit_app.py', 'app/api.py', 'app/agents/decision_agent.py', 'app/agents/applicant_agent.py', 'app/orchestrator.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [36130]
+INFO:     Started server process [37682]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
